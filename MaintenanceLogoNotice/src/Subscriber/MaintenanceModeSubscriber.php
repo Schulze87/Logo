@@ -18,7 +18,7 @@ class MaintenanceModeSubscriber implements EventSubscriberInterface
     {
         $salesChannel = $event->getSalesChannelContext()->getSalesChannel();
 
-        // maintenance ist eine Property des SalesChannel-Entities
-        $event->setParameter('isMaintenanceMode', (bool) $salesChannel->getMaintenance());
+        // Korrekt: isMaintenance() statt getMaintenance()
+        $event->setParameter('isMaintenanceMode', $salesChannel->isMaintenance());
     }
 }
