@@ -1,0 +1,27 @@
+{
+    "name": "dein-vendor/maintenance-logo-notice",
+    "description": "Zeigt einen Wartungsmodus-Hinweis im Header-Logo an",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dein Name"
+        }
+    ],
+    "require": {
+        "shopware/core": "~6.5.0 || ~6.6.0 || ~6.7.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "DeinVendor\\MaintenanceLogoNotice\\MaintenanceLogoNotice",
+        "label": {
+            "de-DE": "Wartungsmodus Logo Hinweis",
+            "en-GB": "Maintenance Mode Logo Notice"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "DeinVendor\\MaintenanceLogoNotice\\": "src/"
+        }
+    }
+}
